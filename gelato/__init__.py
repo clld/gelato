@@ -34,7 +34,7 @@ class GelatoMapMarker(MapMarker):
         if icon:
             try:
                 return svg.data_url(svg.icon(icon))
-            except:
+            except:  # pragma: no cover
                 raise ValueError(icon)
 
         return super(GelatoMapMarker, self).__call__(ctx, req)  # pragma: no cover

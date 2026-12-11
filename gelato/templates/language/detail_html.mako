@@ -17,13 +17,13 @@
         </tr>
         <tr>
             <th>Glottolog variety</th>
-            <td>${h.external_link('http://glottolog.org/resource/languoid/id/' + ctx.languoid.id, label=ctx.languoid.name)}</td>
+            <td>${h.external_link('https://glottolog.org/resource/languoid/id/' + ctx.languoid.id, label=ctx.languoid.name)}</td>
         </tr>
         <tr>
             <th>Glottolog family</th>
             <td>
                 % if ctx.languoid.id != ctx.languoid.family_id:
-                    ${h.external_link('http://glottolog.org/resource/languoid/id/' + ctx.languoid.family_id, label=ctx.languoid.family_name)}
+                    ${h.external_link('https://glottolog.org/resource/languoid/id/' + ctx.languoid.family_id, label=ctx.languoid.family_name)}
                 % else:
                     <em>Isolate</em>
                 % endif

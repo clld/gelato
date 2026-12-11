@@ -14,7 +14,7 @@ from gelato.models import Sample, Measurement, Languoid, Panel, Measure
 
 class LangCol(Col):
     def format(self, item):
-        return HTML.a(item.languoid.name, href="http://glottolog.org/resource/languoid/id/" + item.languoid.id)
+        return HTML.a(item.languoid.name, href="https://glottolog.org/resource/languoid/id/" + item.languoid.id)
 
 
 class FamilyCol(Col):
@@ -25,7 +25,7 @@ class FamilyCol(Col):
                 width='20',
                 src=svg.data_url(svg.icon(item.jsondata['icon']))),
             ' ',
-            HTML.a(item.family_name, href="http://glottolog.org/resource/languoid/id/" + item.family_id),
+            HTML.a(item.family_name, href="https://glottolog.org/resource/languoid/id/" + item.family_id),
             style="white-space: nowrap;")
 
 
